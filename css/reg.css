@@ -49,6 +49,10 @@ input::placeholder {
     color: #FFFFFF99;
 }
 
+input:focus{
+    outline: none;
+}
+
 .buttons {
     width: 100%;
     height: auto;
